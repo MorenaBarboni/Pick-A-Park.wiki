@@ -14,3 +14,8 @@ Even if it's not developed, the presence of a sensor that communicate with the s
 
 # Project Benefits and Innovations
 
+Project is based on the concept of a Smart City, an ideology that aims to realise technologies that allows the user to live better his city and use innovative services. The main benefits of this application are strictly tied to the experience of a user that easily look for a parking space close to the destination.
+
+Many benefits can derived from this application. First of all, the time spent looking for a parking space is lowered. Finding quickly a parking space means less transit time on the road. From this we can assume that the traffic will decrease because the drivers won't drive in vain, but theu are redirected to the parking space. Less traffic means also less pollution, especially in the big cities where this problem is very critic.
+
+The innovations are multiple. In first place the client can decide the distance from a selected destination. The user can also decide if the chosen parking space should be covered or not. During the registration, it's also provided a field to notify if the car is for people with disabilities. The app will redirected these users to the right place. Moreover the parking space can be modified at any moment by the institutions. The sensor will read the car plate: if there's no match, a notification will be sent to the Police, who will fine the driver.
