@@ -8,7 +8,7 @@ The following actors have been identified:
 | Name| Description| 
 | ------------- | ------------- |
 | Driver| It makes use of the parking spots of the city | 
-| Municipality employee| It is responsible for the management of the parking spaces of the city | 
+| Municipality employee| It is responsible for the construction and the usability of the parking spaces of the city | 
 | Parking company employee | It is responsible for a set of parking spaces approved by the municipality | 
 | Municipal police employee | It is responsible for checking the validity of the driver stops | 
 
