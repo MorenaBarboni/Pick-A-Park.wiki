@@ -7,10 +7,10 @@ The following actors have been identified:
 
 | Name| Description| 
 | ------------- | ------------- |
-| Driver| | 
-| Municipality employee| | 
-| Parking company employee | | 
-| Municipal police employee | | 
+| Driver| It makes use of the parking spots of the city | 
+| Municipality employee| It is responsible for the management of the parking spaces of the city | 
+| Parking company employee | It is responsible for a set of parking spaces approved by the municipality | 
+| Municipal police employee | It is responsible for checking the validity of the driver stops | 
 
 
 The **web application** will be accessible by the municipality employees, the parking company employees and the police officers. This represents the frontend of our software management system that will allow the users to manage different types of resources, such as the parking spots and the driver stops. Each type of user is able to access a personal area, from where different functionalities will be made available. 
