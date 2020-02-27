@@ -13,43 +13,43 @@ The next sequence diagram represents a request and response flow for a specific 
 
 ## Methods
 
-### Drivers
+### [[Drivers|Drivers API]]
 * POST _/driver-login_ - Driver login
 * POST _/driver_ - Driver registration
 
-### Web App users
+### [[Web App users|Users API]]
 * GET _/users_ - Retrieve web app user data
 * POST _/login_ - Web app user login
 * POST _/users_ - Web app user registration
 
-### Companies
+### [[Companies|Companies API]]
 * GET _/companies_ - Retrieve all companies data
 * GET _/companies:name_ - Retrieve specific company data
 * POST _/companies_ - Create a new company
-* DELETE _/companies _- Delete a company
+* DELETE _/companies_ - Delete a company
 
-### Parkings
+### [[Parkings|Parkings API]]
 * GET _/companies/:name/parkings_ - Retrieve all the parking spots of a parking company
 * GET _/companies/:name/parkings/:id_ - Retrieve a specific parking spot of a parking company
 * POST _/companies/:name/parkings_ - Create a new parking spot
 * DELETE _/companies/:name/parkings/:id_ - Delete a parking spot
 * PATCH _/companies/:name/parkings/:id_ - Update properties of a parking spot
 
-### Bookings
+### [[Bookings|Bookings API]]
 * POST _/companies/:name/bookings_ - Create a new booking for a parking spot
 
-### Stops
+### [[Stops|Stops API]]
 * GET _/stops_ - Retrieve all the stops
 * PATCH _/stops/:id_ - Update properties of a stop
 
-### Stops simulation
+### [[Stops simulation|Stops API]]
 * POST _/stops/start_ - Simulate driver arrival 
 * PATCH _/stops/end_ - Simulate driver departure
 
-### Destination
+### [[Destination|Destinations API]]
 * GET _/destination_ - Retrieve a parking according to the driver's destination
 
-### Notices
+### [[Notices|Notices API]]
 * POST _/notices_ - Creates a new notice
 
 
