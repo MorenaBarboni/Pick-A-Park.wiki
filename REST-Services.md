@@ -1,7 +1,3 @@
-REST Services
-
-# Api Documentation
-
 The pick a park project comes with built in REST API that offer a simple interface to the different types of users and devices.
 
 ## Description
