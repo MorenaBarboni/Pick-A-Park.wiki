@@ -4,4 +4,7 @@
   * [Drivers](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Drivers-API)
   * [Companies](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Companies-API)
   * [Parkings](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Parkings-API)
+  * [Bookings](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Bookings-API)
   * [Stops](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Stops-API)
+  * [Destinations](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Destination-API)
+  * [Notices](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Notices-API)
