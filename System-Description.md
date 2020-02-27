@@ -36,8 +36,16 @@ An IoT device will be installed on each parking spot. The device will be equippe
 
 ## Project Benefits and Innovations
 
-Project is based on the concept of a Smart City, an ideology that aims to realise technologies that allows the user to live better his city and use innovative services. The main benefits of this application are strictly tied to the experience of a user that easily look for a parking space close to the destination.
+The Pick-a-Park project is based on the concept of a Smart City, an ideology that aims to realise technologies that improves services, infrastructures and quality of life. The main benefits of this project are strictly tied to the definition of a parking infrastructure that allows drivers to easily reach a parking space close to their destination.
 
-Many benefits can derived from this application. First of all, the time spent looking for a parking space is lowered. Finding quickly a parking space means less transit time on the road. From this we can assume that the traffic will decrease because the drivers won't drive in vain, but theu are redirected to the parking space. Less traffic means also less pollution, especially in the big cities where this problem is very critic.
+We summarize some of the most important benefits introduced by the implementation of the system:
 
-The innovations are multiple. In first place the client can decide the distance from a selected destination. The user can also decide if the chosen parking space should be covered or not. During the registration, it's also provided a field to notify if the car is for people with disabilities. The app will redirected these users to the right place. Moreover the parking space can be modified at any moment by the institutions. The sensor will read the car plate: if there's no match, a notification will be sent to the Police, who will fine the driver.
+* **Less time spent searching for a parking space**: First of all, the time spent by a driver looking for a parking space can be significantly reduced. Being able to quickly find a parking space means less transit time on the road. This is useful for the drivers because they will be able to find and book a parking space, wasting less time pointlessly driving around the city.
+
+* **Less pollution**: However it is also beneficial for the environment, as less traffic means less pollution, especially in the big cities where this problem is very critic.
+
+* **Support for accessible parkings**: It is possible to search for parkings that present specific characteristics. For instance, it is possible to search for indoor, outdoor and accessible parkings, and to decrease the maximum distance between the parking and the final destination.
+
+* **Analytics**: Both the Municipality and the parking companies will be able to access analitycs that will provide useful insights about the usage and the profits of each parking space. For instance, the municipality can determine the best period of the week to disable a parking space and carry out works in the area.
+
+* **Stops management**: Parking companies will be able to check the payments and the status of each stop. For instance, it is possible to determine if a driver is using a parking spot whitout a valid prenotation, or if he's using a parking spot that had been booked by someone else. It is also possible to check if the user is late with the payment. Eventual problems can be notified to the municipal police through a notification system.
