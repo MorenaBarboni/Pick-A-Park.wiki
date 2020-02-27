@@ -1,4 +1,5 @@
 * [System Description](https://github.com/MorenaBarboni/Pick-A-Park/wiki/System-Description)
+* [Architectural Description](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Architectural-Description)
 * [REST services documentation](https://github.com/MorenaBarboni/Pick-A-Park/wiki/REST-Services)
   * [Users](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Users-API)
   * [Drivers](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Drivers-API)
