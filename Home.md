@@ -1,1 +1,1 @@
-Architectural Description
+Welcome to Pick-a-Park Wiki!
