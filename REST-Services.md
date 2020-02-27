@@ -18,42 +18,42 @@ The next sequence diagram represents a request and response flow for a specific 
 ## Methods
 
 ### Drivers
-* POST /driver-login - Driver login
-* POST /driver - Driver registration
+* POST _/driver-login_ - Driver login
+* POST _/driver_ - Driver registration
 
 ### Web App users
-* GET /users - Retrieve web app user data
-* POST /login - Web app user login
-* POST /users - Web app user registration
+* GET _/users_ - Retrieve web app user data
+* POST _/login_ - Web app user login
+* POST _/users_ - Web app user registration
 
 ### Companies
-* GET /companies - Retrieve all companies data
-* GET /companies:name - Retrieve specific company data
-* POST /companies - Create a new company
-* DELETE /companies - Delete a new company
+* GET _/companies_ - Retrieve all companies data
+* GET _/companies:name_ - Retrieve specific company data
+* POST _/companies_ - Create a new company
+* DELETE _/companies _- Delete a company
 
 ### Parkings
-* GET /companies/:name/parkings - Retrieve all the parking spots of a parking company
-* GET /companies/:name/parkings/:id - Retrieve a specific parking spot of a parking company
-* POST /companies/:name/parkings - Create a new parking spot
-* DELETE /companies/:name/parkings/:id - Delete a parking spot
-* PATCH /companies/:name/parkings/:id - Updates properties of a parking spot
+* GET _/companies/:name/parkings_ - Retrieve all the parking spots of a parking company
+* GET _/companies/:name/parkings/:id_ - Retrieve a specific parking spot of a parking company
+* POST _/companies/:name/parkings_ - Create a new parking spot
+* DELETE _/companies/:name/parkings/:id_ - Delete a parking spot
+* PATCH _/companies/:name/parkings/:id_ - Update properties of a parking spot
 
 ### Bookings
-* POST /companies/:name/bookings - Create a new booking for a parking spot
+* POST _/companies/:name/bookings_ - Create a new booking for a parking spot
 
 ### Stops
-* GET /stops - Retrieve all the stops
-* PATCH /stops/:id - Updates properties of a stop
+* GET _/stops_ - Retrieve all the stops
+* PATCH _/stops/:id_ - Update properties of a stop
 
 ### Stops simulation
-* POST /stops/start - Simulates driver arrival 
-* PATCH /stops/end - Simulates driver departure
+* POST _/stops/start_ - Simulate driver arrival 
+* PATCH _/stops/end_ - Simulate driver departure
 
 ### Destination
-* GET /destination - Retrieves a parking according to the driver's destination
+* GET _/destination_ - Retrieve a parking according to the driver's destination
 
 ### Notices
-* POST /notices - Creates a new notice
+* POST _/notices_ - Creates a new notice
 
 
