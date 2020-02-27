@@ -1,18 +1,37 @@
-The system allows the booking through the app of a parking space near the destination. The system is composed by three parts usable by the various users: the web application, used by institutions and parking companies, the Android app, mainly used by drivers, and a sensor capable of send messages to the server.
+# System Description
 
-The web application, accessible only by the Municipality, the Parking Companies and the Police Officers, allows the user to control and manage the avaiable parking spaces. Each actor has his personal area where he can access to the parking management or to check possible issues.
+## Overview
+The Pick-a-Park system has been created to solve the problem of reducing the time to find a parking space when driving through the city. To this end, the system has been designed to include four main components: A web application for the institutions and the parking companies, a mobile application for the drivers, and a parking spot IoT device. A main server will provide RESTful APIs in order to interact with the clients.
 
-The Android app, avaiable for anyone who has an account, allows to search a parking space after the driver selected a destination. The distance from the parking space can be set by the driver, that can book one of the selected parking spaces.
+The following actors have been identified:
 
-# Objectives
+| Name| Description| 
+| ------------- | ------------- |
+| Driver| | 
+| Municipality employee| | 
+| Parking company employee | | 
+| Municipal police employee | | 
 
-The main goal of the project is to grant a useful service for the drivers who are looking for a parking space near as possible to the destination. The Android app should let the client search for a parking space near the destination in a dynamic and continous way. In fact, the app will update the list of avaiable parking spaces, warning the client of a possible spot closer than the one booked at the beginning. A Google Maps navigator will be included in the app that will inform the driver about his position.
 
-Talking about the web app, it will be possible to access to the system through a simple login. The involved actors are: Municipality, Parking Companies and Police Officers. Goal of this part of the application is to manage and control the avaiable parking spaces. The web application will be used by the Municipality to check the parking space and assign them to a Parking Company. The Municipality will be also able to check the actual status of a parking space and then decide to deactivate a parking space due to road work, for example. The Parking Company can modify the price of a parking space and issue to the Municipality a request to assign them a parking space. They will be also able to notify to the Police a missing payment or any other problem. The Police Officer will be able to access the platform only to check for issue and provide the right sanction.
+The **web application** will be accessible by the municipality employees, the parking company employees and the police officers. This represents the frontend of our software management system that will allow the users to manage different types of resources, such as the parking spots and the driver stops. Each type of user is able to access a personal area, from where different functionalities will be made available. 
 
-Even if it's not developed, the presence of a sensor that communicate with the server should be considered. It will be an IoT device with a sensor the read the car plate and communicate to the server with an embedded antenna.
+The **mobile application** has been designed for the drivers. Its main objective is to allow a driver to input a destination, in order to retrieve the closest available parking space. The maximum distance from the parking space can be set by the user, that can decide if he wants to book the proposed result. In that case, the driver will be directed towards such destination. Even if the navigation is the core of the application, it will also  include additional functionalities such as management of vehicles, stops and payment methods.
 
-# Project Benefits and Innovations
+Moreover, the system foresees the presence of an **IoT device** installed in correspondence of each parking spot.  The sensors will allow to determine if the space is free or busy, and an a third party service will be invoked to allow the recognition of the plate number of the vehicle.
+
+## Objectives
+
+The main goal of the project is to grant a useful service to the drivers who are looking for a parking space as near as possible to their final destination. Therefore, the Android application will let the user start a research for a parking space in a dynamic and continous way. In fact, the application will send requests to the server to check if a parking spot closer to the current one has become free. A navigation activity will be included in the application to inform the driver about his position and his distance from the parking spot.\
+In order to provide an accessible service, the booking activity will be designed to allow a research for parking spots with specific characteristics. These include the possibility of searching for an indoor, outdoor and accessible parking, and to choose the maximum distance between the parking spot and the driver's destination.
+
+The main goal of the web application is to provide insights about the status of the parking spots managed by the system, however, different objectives have been defined according to the actor considered.\
+A municipality employee will be able to approve parking spaces request sent by the companies. Moreover, they will also be able to check the current status of each parking space and, if needed, decide to deactivate a parking space. This can be useful in many situation, such as road work in the area.\
+Each parking company will have a private area from which it will be able to request new parking spaces to the municipality. The application will show the status of each parking spot in real-time, and will show useful insights about the usage of each parking spot. The companies will also be able to check problematic stops, such as the ones that have not been paid by the drivers, and invalid stops. These problems can be notified to the municipal police through a notification system.\
+The municipal police employees will be able to access the platform to check for notifications and issues sent by the parking companies, and proceed to remove the vehicle or impose a sanction.
+
+A microcontroller board will be installed on each parking spot. The device will be equipped with sensors to determine the status of the parking spot, and it will be able to communicate with the server thorugh an embedded antenna.
+
+## Project Benefits and Innovations
 
 Project is based on the concept of a Smart City, an ideology that aims to realise technologies that allows the user to live better his city and use innovative services. The main benefits of this application are strictly tied to the experience of a user that easily look for a parking space close to the destination.
 
