@@ -6,5 +6,5 @@
   * [Parkings](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Parkings-API)
   * [Bookings](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Bookings-API)
   * [Stops](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Stops-API)
-  * [Destinations](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Destination-API)
+  * [Destinations](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Destinations-API)
   * [Notices](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Notices-API)
