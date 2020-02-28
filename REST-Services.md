@@ -2,14 +2,23 @@ The pick a park project comes with built in REST API that offer a simple interfa
 
 ## Description
 
-The following sequence diagram represent a high-level request and response data flow of our MEAN stack application. The client-side consists of the web application AngularJs client. However, this can be replaced by the mobile Android client or the parking spot device. In that case, the client would directly send RESTful API requests to the NodeJs server. &nbsp;
-<br/>
-[[/Images/APIsequence.jpg|API sequence]]
-<br/>
-The next sequence diagram represents a request and response flow for a specific request. A parking company employee accesses the management web page, and the controller initializes itself,  triggering a function to retrieve all the parking spots managed by the company. Then the controller calls the service function `parkingComp.getParkings(user.company)`. Services expose functionalities to the controllers and increase modularity and reusability in our application. When the function is called, the corresponding RESTful api request is triggered. The NodeJs server handles the API request and response. The server handles these requests in an asynchronous and non-blocking way. When the query data has been retrieved, the callback function is invoked and the json response is returned to the client.<br/>
+The following sequence diagram represent a high-level request and response data flow of our MEAN stack application. The client-side consists of the web application AngularJs client. However, this can be replaced by the mobile Android client or the parking spot device. In that case, the client would directly send RESTful API requests to the NodeJs server.
 
+<br/>
+<p align="center">
+<img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/APIsequence.jpg">
+</p>
+<br/>
 
-[[/Images/APIsequence2.jpg|API sequence 2]]
+<p>
+The next sequence diagram represents a request and response flow for a specific request. A parking company employee accesses the management web page, and the controller initializes itself,  triggering a function to retrieve all the parking spots managed by the company. Then the controller calls the service function `parkingComp.getParkings(user.company)`. Services expose functionalities to the controllers and increase modularity and reusability in our application. When the function is called, the corresponding RESTful api request is triggered. The NodeJs server handles the API request and response. The server handles these requests in an asynchronous and non-blocking way. When the query data has been retrieved, the callback function is invoked and the json response is returned to the client. </p>
+
+<br/>
+<p align="center">
+<img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/APIsequence2.jpg">
+</p>
+<br/>
+
 
 ## Methods
 
