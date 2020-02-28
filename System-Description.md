@@ -1,7 +1,8 @@
 # System Description
 
 ## Overview
-The Pick-a-Park system has been created to solve the problem of reducing the time to find a parking space when driving through the city. To this end, the system has been designed to include four main components: A web application for the institutions and the parking companies, a mobile application for the drivers, and a parking spot IoT device. A main server will provide RESTful APIs in order to interact with the clients.
+The Pick-a-Park system has been created to solve the problem of reducing the time to find a parking space when driving through the city. <br/>
+To this end, the system has been designed to include four main components: A web application for the institutions and the parking companies, a mobile application for the drivers, and a parking spot IoT device. A main server will provide RESTful APIs in order to interact with the clients.
 
 The following actors have been identified:
 
