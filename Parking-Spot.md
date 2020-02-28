@@ -35,6 +35,6 @@ When the vehicle leaves the parking spot, the IR sensor detects the motion and t
 
 So each parking spot will be able to detect the arrival and the departure of a vehicle. These events trigger two API calls to the server, to create and update a stop document respectively. We defined two APIs to simulate these two scenarios:
 
-* **Stop start**: The API takes as an input the ID of the parking spot, the name of the parking company that manages the parking and the license plate read by the sensor. The server side logic creates a new stop document from the data, applies a timestamp to the stop, and checks if there is an active booking for the plate read by the sensor. If there is no booking, the stop is registered as invalid.
+* **Stop start**: The API takes as an input the ID of the parking spot, the name of the parking company and the license plate read by the sensor. The server side logic creates a new stop document from the received data, applies a timestamp to the stop, and checks if there is an active booking for the plate number read by the sensor. If there is no booking, the stop is registered as invalid.
 
 * **Stop end**: When the driver leaves the parking spot, the relative stop document is updated. A departure timestamp is added to the document, and the total cost of the stop is calculated.
