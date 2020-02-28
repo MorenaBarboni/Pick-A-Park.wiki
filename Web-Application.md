@@ -28,7 +28,7 @@ AngularJS is a browser-independent, open-source JavaScript framework. It is base
 * **Controller**: it’s the code that determines how the model and the view interact. The business logic resides in the controller, as it performs the actions that control the behaviour of the application.
 
 <p align="center">
-<img align="center" width="800px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/AngularMVC.jpg">
+<img align="center" width="700px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/AngularMVC.jpg">
 </p>
 
 ## Server side
