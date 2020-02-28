@@ -1,6 +1,7 @@
 * [System Description](https://github.com/MorenaBarboni/Pick-A-Park/wiki/System-Description)
 * [Architectural Description](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Architectural-Description)
   * [Web Application](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Web-Application)
+  * [Mobile Application](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Mobile-Application)
   * [Parking Spot](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Parking-Spot)
 * [REST services documentation](https://github.com/MorenaBarboni/Pick-A-Park/wiki/REST-Services)
   * [Users](https://github.com/MorenaBarboni/Pick-A-Park/wiki/Users-API)
