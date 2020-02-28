@@ -11,7 +11,9 @@ The following sequence diagram represent a high-level request and response data 
 <br/>
 
 <p>
-The next sequence diagram represents a request and response flow for a specific request. A parking company employee accesses the management web page, and the controller initializes itself,  triggering a function to retrieve all the parking spots managed by the company. Then the controller calls the service function `parkingComp.getParkings(user.company)`. Services expose functionalities to the controllers and increase modularity and reusability in our application. When the function is called, the corresponding RESTful api request is triggered. The NodeJs server handles the API request and response. The server handles these requests in an asynchronous and non-blocking way. When the query data has been retrieved, the callback function is invoked and the json response is returned to the client. </p>
+The next sequence diagram represents a request and response flow for a specific request.
+
+A parking company employee accesses the management web page, and the controller initializes itself,  triggering a function to retrieve all the parking spots managed by the company. Then the controller calls the service function `parkingComp.getParkings(user.company)`. Services expose functionalities to the controllers and increase modularity and reusability in our application. When the function is called, the corresponding RESTful api request is triggered. The NodeJs server handles the API request and response. The server handles these requests in an asynchronous and non-blocking way. When the query data has been retrieved, the callback function is invoked and the json response is returned to the client. </p>
 
 <br/>
 <p align="center">
