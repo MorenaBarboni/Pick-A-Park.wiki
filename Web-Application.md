@@ -1,4 +1,4 @@
-## General description
+## Overview
 The web application has been developed with the MEAN stack. MEAN is an open-source stack of Javascript-based technologies that support the MVC (Model View Controller) architectural pattern. MEAN is an acronym for the four main technologies (from client-side, to server-side, to database) of the stack. These are:
 
 * **M = MongoDB** is a document-oriented database that implements a NoSQL structure. MongoDB is also available as MongoDB Atlas, a fully managed cloud database.
