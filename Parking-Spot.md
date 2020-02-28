@@ -25,16 +25,15 @@ The detection process will work as follows:
 
 When a vehicle first arrives at the parking spot, the IR sensor detects motion, and the camera takes a photo. The controller will send a request to the OpenALPR service containing the picture of the car to be identified. Then, the OpenALPR API returns the car details containing the plate number. <br/>
 
-
 <p align="center">
 <img align="center" width="900px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/parkingArrival.jpg">
-</p> <br/>
+</p>
 
 At this point, the controller sends a new request to the server containing the license plate number and the details of the parking spot. This triggers the creation of a new stop document in the database. <br/>
 
 <p align="center">
 <img align="center" width="900px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/parkingDeparture.jpg">
-</p> <br/>
+</p>
 
 When the vehicle leaves the parking spot, the IR sensor detects the motion and the controller sends a new request to the server. This request updates the stop document created during the arrival of the vehicle.
 
