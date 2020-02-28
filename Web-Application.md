@@ -54,3 +54,10 @@ The main advantages of using MongoDB are:
 * **High Performance**
 * **Built for the cloud**
 
+The following diagram shows the database schemas that have been defined.
+
+<p align="center">
+<img align="center" width="700px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/DBdiagram.png">
+</p>
+
+
