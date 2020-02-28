@@ -38,3 +38,10 @@ So each parking spot will be able to detect the arrival and the departure of a v
 * **Stop start**: The API takes as an input the ID of the parking spot, the name of the parking company and the license plate read by the sensor. The server side logic creates a new stop document from the received data, applies a timestamp to the stop, and checks if there is an active booking for the plate number read by the sensor. If there is no booking, the stop is registered as invalid.
 
 * **Stop end**: When the driver leaves the parking spot, the relative stop document is updated. A departure timestamp is added to the document, and the total cost of the stop is calculated.
+
+The following sequence diagrams show the complete flow of requests and responses both for the arrival and the departure of the vehicle.
+
+[[/Images/sequenceArrival.jpg|Sequence Arrival]]
+
+[[/Images/sequenceDeparture.jpg|Sequence Departure]]
+
