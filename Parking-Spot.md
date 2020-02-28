@@ -25,23 +25,32 @@ The detection process will work as follows:
 
 When a vehicle first arrives at the parking spot, the IR sensor detects motion, and the camera takes a photo. The controller will send a request to the OpenALPR service containing the picture of the car to be identified. Then, the OpenALPR API returns the car details containing the plate number. 
 
-[[/Images/parkingArrival.jpg| Arrival]]
+
+<p align="center">
+<img align="center" width="900px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/parkingArrival.jpg">
+</p>
+
 
 At this point, the controller sends a new request to the server containing the license plate number and the details of the parking spot. This triggers the creation of a new stop document in the database.
 
-[[/Images/parkingDeparture.jpg| Departure]]
+<p align="center">
+<img align="center" width="900px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/parkingDeparture.jpg">
+</p>
 
 When the vehicle leaves the parking spot, the IR sensor detects the motion and the controller sends a new request to the server. This request updates the stop document created during the arrival of the vehicle.
 
 So each parking spot will be able to detect the arrival and the departure of a vehicle. These events trigger two API calls to the server, to create and update a stop document respectively. We defined two APIs to simulate these two scenarios:
 
-* **Stop start**: The API takes as an input the ID of the parking spot, the name of the parking company and the license plate read by the sensor. The server side logic creates a new stop document from the received data, applies a timestamp to the stop, and checks if there is an active booking for the plate number read by the sensor. If there is no booking, the stop is registered as invalid.
-
-* **Stop end**: When the driver leaves the parking spot, the relative stop document is updated. A departure timestamp is added to the document, and the total cost of the stop is calculated.
-
-The following sequence diagrams show the complete flow of requests and responses both for the arrival and the departure of the vehicle.
+* **Stop start**: The API takes as an input the ID of the parking spot, the name of the parking company and the license plate read by the sensor. The server side logic creates a new stop document from the received data, applies a timestamp to the stop, and checks if there is an active booking for the plate number read by the sensor. If there is no booking, the stop is registered as invalid. <br/><br/>
 
 [[/Images/sequenceArrival.jpg|Sequence Arrival]]
+<br/><br/>
+
+
+* **Stop end**: When the driver leaves the parking spot, the relative stop document is updated. A departure timestamp is added to the document, and the total cost of the stop is calculated.<br/><br/>
 
 [[/Images/sequenceDeparture.jpg|Sequence Departure]]
+
+
+
 
