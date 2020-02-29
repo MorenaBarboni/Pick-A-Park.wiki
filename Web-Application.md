@@ -30,7 +30,7 @@ AngularJS is a browser-independent, open-source JavaScript framework. It is base
 
 * **Model**: it’s responsible for managing application data. All the data is fetched from the server through the model. Whenever a user is interacting with the view,  the data being displayed will be coming from the model.  The definition of the models is handled with Mongoose.
 
-* **View**: displays data to the end user. It represents the interface that the users interacts with. The presentation is triggered by the controller, and changes according to the model. In our application, each view is linked to a single controller, but there might be multiple views binded to the same controller.
+* **View**: displays data to the end user. It represents the interface that the users interacts with. The presentation is triggered by the controller, and changes according to the model. In our application, each view is linked to a single controller, but there might be multiple views bound to the same controller.
 
 * **Controller**: it’s the code that determines how the model and the view interact. The business logic resides in the controller, because it performs the actions that control the behaviour of the application. Each controller  can determine the behaviour of one or more views.\
 A separate controller has been defined for each actor that makes use of the application. A homepage controller has also been defined to handle authentication activities. So we have:
@@ -42,32 +42,75 @@ A separate controller has been defined for each actor that makes use of the appl
 
 
 **AngularJS Services**
-
+<p>
 One of the most important elements of the client-side architecture is given by the AngularJS services.
-The service layer exposes API call functions to the controllers. When a controller calls a service function, the corresponding API call is triggered. When the data is returned, the service takes care of parsing the response and returning it to the controller. The main advantage in using services is that they increase modularity and reusability in our application. In particular, we defined a separate service for each type of resource. In this way, the controllers will only be injected with the services that expose the required functionalites.
-
+The service layer exposes API call functions to the controllers. When a controller calls a service function, the corresponding API call is triggered. When the data is returned, the service takes care of parsing the response and returning it to the controller. <br/>
+The main advantage in using services is that they increase modularity and reusability in our application. <br/>
+In particular, we defined a separate service for each type of resource. In this way, the controllers will only be injected with the services that expose the required functionalites.
+</p>
 
 ## Server side
 ### NodeJS
 
-Node.js is a lightweight server-side platform to build fast and scalable web applications. This technology presents some fundamental advantages that make it perfect for IoT environments. First of all,  it is able to handle concurrent requests very quickly by applying the asynchronous event-driven I/O model. This means that the server never waits for an API to return data, but it moves on to the next request after calling the API. This is perfect for distributed real-time applications and IoT scenarios characterized by a heavy flow of data, which must be processed in real time. Moreover, a NodeJS server executes code fast improving performance, and can handle a large number of client requests. It can also expose APIs to allow the interaction with physical sensors. 
+<p>
+Node.js is a lightweight server-side platform to build fast and scalable web applications. <br/>
+This technology presents some fundamental advantages that make it perfect for IoT environments. First of all,  it is able to handle concurrent requests very quickly by applying the asynchronous event-driven I/O model. This means that the server never waits for an API to return data, but it moves on to the next request after calling the API. This is perfect for distributed real-time applications and IoT scenarios characterized by a heavy flow of data, which must be processed in real time. <br/>
+Moreover, a NodeJS server executes code fast improving performance, and can handle a large number of client requests. It can also expose APIs to allow the interaction with physical sensors. 
+</p>
 
 ### ExpressJS
 
 ExpressJs is a  lightweight server framework that provides additional features to extend server-side coding. It is mainly used for managing routing, handling HTTP requests and simplifying the definition of REST APIs. Express allows us to define a middleware to respond to RESTful requests.
 
+### Mongoose library
+<p>
+Mongoose is an <b>ODM (Object Data Modeling)</b> library for MongoDB. It allows us to easily define objects by means of a schema that is mapped to a MongoDB document. A Mongoose schema defines the structure of the documents that will be stored in the database. Once a schema is defined, Mongoose lets us create a model based on that schema. Once a model has been defined, we can create an instance of a document. <br/> The following code shows an example of model for the Notices:<br/></p>
+
+```javascript
+var mongoose = require("mongoose");
+
+var noticeSchema = new mongoose.Schema({
+  stopId: {
+    type: String,
+    required: true
+  },
+  solved: {
+    type: Boolean,
+    default: false
+  },
+  company: {
+    type: String,
+    required: true
+  },
+  sentBy: {
+    type: String,
+    required: true
+  },
+  timestamp: {
+    type: Date,
+    required: true
+  }
+}
+const Notice = (module.exports = mongoose.model("Notice", noticeSchema));
+```
+
+<p>
+All the resources of our system have been modeled with the Mongoose library.
+Once all the resources have been modeled through schemas, Mongoose allows us to use many different functions to save, delete, and query the data using MongoDB functions. Several back-end controller have been defined to allow the interaction between Express.JS and the Mongoose functions. In this way, whenever an API is called, it can be mapped to the corresponding function to be executed.
+</p>
+ 
 ## Database
 ### MongoDB
 
-MongoDB is a NoSQL open-source, cross-platform database. It features  Document Oriented Storage, which means that data is stored in the form of JSON-like documents.
-**Mongoose** is an ODM (Object Data Modeling) library for MongoDB. It allows us to easily define objects by means of a schema that is mapped to a MongoDB document. A mongoose schema defines the structure of the document, while a model creates an instance of a document from a schema. 
+MongoDB is a NoSQL open-source, cross-platform database. It features  Document Oriented Storage, which means that data is stored in the form of JSON-like documents. These documents are saved inside a collection.
+
 
 The main advantages of using MongoDB are: 
 
-* **Flexible Models**: MongoDB has a schema-less structure, meaning that the structure of the documents can vary. This speeds up application development.
+
+* **Flexible Models**: MongoDB has a schema-less structure, meaning that the structure of the documents can vary. This speeds up application development and allows greater flexibility during development. This is especially useful during Agile development, as changes can be frequent and unpredictable.
 * **Geospatial support**: MongoDB supports query operations on geospatial data. The database schemas support the storage of location data as GeoJSON objects. This allows us to perform a set of geospatial queries on these objects. 
-* **Scalability**
-* **High Performance**
+* **Scalability and performance** NoSQL databases are more scalable and provide superior performance when compared to relational databases;
 * **Built for the cloud**
 
 The following diagram shows the database schemas that have been defined.
