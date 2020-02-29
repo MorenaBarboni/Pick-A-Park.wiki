@@ -1,10 +1,11 @@
 
 ## Overview
-The third type of client is defined by the microcontroller that will be installed in correspondence of each parking spot.
-
-The system will be able to communicate with the server through the RESTful service in order to register the data concerning the activity of the vehicles, and to update the status of the parking spot in real-time.
+<p>
+Each parking spot will be equipped with a microcontroller and a set of sensors. <br/>
+The device will be able to communicate with the server through the RESTful service in order to register the data concerning the activity of the vehicles, and to update the status of the parking spot in real-time. <br/>
 Moreover, it will communicate with the OpenALPR service to perform vehicle recognition operations.
-The **OpenALPR** Cloud API is a web service that analyzes images of vehicles and responds with detailed information, including the license plate. 
+The <b>OpenALPR</b> Cloud API is a web service that analyzes images of vehicles and responds with detailed information, including the license plate. 
+</p>
 
 The system will work as follows:
 
