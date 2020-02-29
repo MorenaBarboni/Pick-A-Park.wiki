@@ -105,15 +105,17 @@ Once all the resources have been modeled through schemas, Mongoose allows us to 
 MongoDB is a NoSQL open-source, cross-platform database. It features  Document Oriented Storage, which means that data is stored in the form of JSON-like documents. These documents are saved inside a collection.
 
 
-The main advantages of using MongoDB are: 
+The main characteristics of MongoDB that make it the perfect choice for the development of our system are: 
 
 
-* **Flexible Models**: MongoDB has a schema-less structure, meaning that the structure of the documents can vary. This speeds up application development and allows greater flexibility during development. This is especially useful during Agile development, as changes can be frequent and unpredictable.
+* **Flexible Models**: MongoDB has a schema-less structure, meaning that the structure of the documents can vary. This speeds up application development and allows greater flexibility during development.\
+This is especially useful during Agile development, as it makes it possible to modify the schemas with ease during each sprint. In fact, relational databases require to define schemas in advance, before actually adding data. This is not ideal for Agile development because as more features get completed, the schema might need to change. With MongoDB there is no need to migrate the database after every change to the schema.
+
 * **Geospatial support**: MongoDB supports query operations on geospatial data. The database schemas support the storage of location data as GeoJSON objects. This allows us to perform a set of geospatial queries on these objects. 
 * **Scalability and performance** NoSQL databases are more scalable and provide superior performance when compared to relational databases;
-* **Built for the cloud**
+* **Built for the cloud**: MongoDB Atlas is a fully-managed cloud database. It allows us to easily create a cluster that grants us high availability, security and performance. 
 
-The following diagram shows the database schemas that have been defined.
+The following diagram shows the database schemas that have been defined for our system.
 
 <p align="center">
 <img align="center" width="700px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/DBdiagram.png">
