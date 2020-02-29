@@ -98,6 +98,13 @@ const Notice = (module.exports = mongoose.model("Notice", noticeSchema));
 All the resources of our system have been modeled with the Mongoose library.
 Once all the resources have been modeled through schemas, Mongoose allows us to use many different functions to save, delete, and query the data using MongoDB functions. Several back-end controller have been defined to allow the interaction between Express.JS and the Mongoose functions. In this way, whenever an API is called, it can be mapped to the corresponding function to be executed.
 </p>
+
+The following diagram shows the database schemas that have been defined for our system.
+
+<p align="center">
+<img align="center" width="700px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/DBdiagram.png">
+</p>
+
  
 ## Database
 ### MongoDB
@@ -115,10 +122,5 @@ This is especially useful during Agile development, as it makes it possible to m
 * **Scalability and performance** NoSQL databases are more scalable and provide superior performance when compared to relational databases;
 * **Built for the cloud**: MongoDB Atlas is a fully-managed cloud database. It allows us to easily create a cluster that grants us high availability, security and performance. 
 
-The following diagram shows the database schemas that have been defined for our system.
-
-<p align="center">
-<img align="center" width="700px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/DBdiagram.png">
-</p>
 
 
