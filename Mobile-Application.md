@@ -28,7 +28,7 @@ The following schema shows the general architecture of the Android application.
   <th>Description</th>
   </tr>
   <tr>
-    <td><img height="500px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen9.png"></td>
+    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen9.png"></td>
     <td>This is the screen shown after installing the application on your device. At this point, the user can choose whether to: <br/>
 <ul>
   <li>Log in to the application clicking the button on the left;</li>
@@ -45,9 +45,8 @@ The following schema shows the general architecture of the Android application.
   <th>Description</th>
   </tr>
   <tr>
-    <td><img height="500px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen0.png"></td>
+    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen0.png"></td>
     <td>In this activity a user can register as a driver:
-
 <ul>
   <li>"Name" and "Surname" fields cannot be empty;</li>
   <li>"email" and "telephone number" fields cannot be empty and must be consistent (e.g. email@mail.com and 555 555)</li>
@@ -59,3 +58,23 @@ By clicking the "sign in" button the data entered by the user is sent to the ser
   </tr>
 </table>
 
+
+<br/>
+<table style="width:100%">
+  <tr>
+    <th>LogInActivity</th>
+  <th>Description</th>
+  </tr>
+  <tr>
+    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen1.png"></td>
+    <td>
+In this activity a user can log in as a driver with:
+<ul>
+  <li>His phone number;</li>
+  <li>His password</li>
+</li>
+</ul>
+By clicking the "log in" button the data entered by the user is sent to the server in POST to be validated, if there are no problems the user is redirected to homeActivity.
+</td>
+  </tr>
+</table>
