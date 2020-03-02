@@ -20,14 +20,6 @@ The following schema shows the general architecture of the Android application.
 <img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/architecture.png">
 <br/>
 
-In order to better show how the mobile application interacts with the server and the third-party services, we report the following sequence diagram. The diagram shows the flow of requests and responses during the parking spot research, booking and navigation stages.
-<br/><br/>
-
-<p align="center">
-<img align="center" width="700px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/SequenceApp.png">
-</p>
-
-
 
 ## Activities
 
@@ -191,6 +183,14 @@ PLEASE NOTE: the application is under development so the route is represented by
   </tr>
 </table>
 <br/>
+
+In order to better show how the mobile application interacts with the server and the third-party services, we report the following sequence diagram. The diagram shows the flow of requests and responses during the parking spot research, booking and navigation stages.
+<br/><br/>
+
+<p align="center">
+<img align="center" width="700px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/SequenceApp.png">
+</p>
+
 
 ## Future Developments
 
