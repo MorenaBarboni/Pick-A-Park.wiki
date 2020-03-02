@@ -1,1 +1,39 @@
-...
+## Overview
+<p>
+The Android application has been designed to have many functionalities, such as managing payments, vehicles and stops for the driver. However, its core functionalities consist in the parking booking and the navigation. These allow a driver to search for a parking spot near its final destination and place a reservation. Then the application directs the driver towards the parking spot.
+</p>
+
+<p>
+The application interacts with the Pick-A-Park API services to perform user authentication, and to manage payments and bookings. However, <b>Google APIs</b> are also used to implement an efficient navigation functionality. These are:
+<ul>
+  <li> <b>Geocoding:</b> The Geocoding API service allows to convert the address input by the user into geographic coordinates (latitude and longitude). The data can then be sent to the central server to retrieve the closest parking with more precision. </li>
+  <li><b>Directions:</b> The Google Directions API service allows to calculate directions between locations. It is possible to search for directions specifically for driving. Once specified the origin and the destination (in form of a string, or as coordinates), it is possible to obtain the most efficient routes between the two locations.  This allows the application to direct the driver towards the parking spot in the most efficient way, as the API takes into account travel time, distance and other factors to pick the best route. </li>
+</ul>
+
+All the HTTP requests are handled by means of the <b>Volley</b> library.
+</p>
+
+## Architecture
+
+The following schema shows the general architecture of the Android application.
+
+<img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/architecture.png">
+
+<p align="center">
+<table style="width:100%">
+  <tr>
+    <th>MainActivity</th>
+  <th>Description</th>
+  </tr>
+  <tr>
+    <td><img height="400px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen9.png"></td>
+    <td>This is the screen shown after installing the application on your device. At this point, the user can choose whether to:
+<ul>
+  <li>Log in to the application clicking the button on the left;</li>
+  <li>Register himself clicking in the “Sign In” button; </li>
+</ul>
+</td>
+  </tr>
+</table>
+<p/>
+
