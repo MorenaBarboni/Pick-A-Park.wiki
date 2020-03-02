@@ -88,8 +88,7 @@ By clicking the "log in" button the data entered by the user is sent to the serv
   <tr>
     <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen3.png"></td>
     <td>
-In this activity a driver can access to the application functionalities:
-
+In this activity a driver can access to the application functionalities: <br/>
 <ul>
   <li>By clicking on the <b>FIND A PARK</b> button the driver has access to the main function of the application, that is to find and book a parking space near the destination;</li>
   <li>By clicking on the <b>DETAILS</b> button the user can view and modify his data, for example add his vehicles and payment methods;</li>
@@ -104,3 +103,24 @@ by clicking the <b>LOG OUT</b> button the user can log out from the application 
   </tr>
 </table>
 
+<br/>
+<table style="width:100%">
+  <tr>
+    <th>StartAndDestinationActivity</th>
+  <th>Description</th>
+  </tr>
+  <tr>
+    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen4.png"></td>
+    <td>
+By clicking on the “FIND A PARK” button the driver arrives to this activity. At this point the driver must insert two addresses:
+<ul>
+  <li>The start address;</li>
+  <li>The address of the destination</li>
+</li>
+</ul>
+
+Once the user clicks on the confirm button, the Geocoding API are called: those API allows to convert the address input by the user into geographic coordinates ( latitude and longitude).
+Geographic coordinates will be then used to retrieve the directions. The user is then redirected to the FindAParkSelectionActivity activity 
+</td>
+  </tr>
+</table>
