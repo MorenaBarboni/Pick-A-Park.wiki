@@ -124,3 +124,20 @@ Geographic coordinates will be then used to retrieve the directions. The user is
 </td>
   </tr>
 </table>
+
+<br/>
+<table style="width:100%">
+  <tr>
+    <th>FindAParkSelectionActivity</th>
+  <th>Description</th>
+  </tr>
+  <tr>
+    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen5.png"></td>
+    <td>
+
+In this activity the user can choose which vehicle and payment method to use, and his preferences for the parking spot.
+
+Once it is done, the user can click on “Find your park”. A GET request is sent to the server to obtain the parking closest to the previously specified user destination. If a parking is available, the user is redirected to the BookingConfirmationActivity activity.
+</td>
+  </tr>
+</table>
