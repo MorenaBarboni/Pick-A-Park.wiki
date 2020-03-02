@@ -141,3 +141,18 @@ Once it is done, the user can click on “Find your park”. A GET request is se
 </td>
   </tr>
 </table>
+
+<br/>
+<table style="width:100%">
+  <tr>
+    <th>BookingConfirmationActivity</th>
+  <th>Description</th>
+  </tr>
+  <tr>
+    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen6.png"></td>
+    <td>
+In this activity the parking details are shown and the user can confirm the reservation and have the necessary information to get to the parking.
+If there were no problems with the booking, the user is redirected to the activity MapActivity.
+</td>
+  </tr>
+</table>
