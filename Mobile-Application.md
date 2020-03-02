@@ -78,3 +78,29 @@ By clicking the "log in" button the data entered by the user is sent to the serv
 </td>
   </tr>
 </table>
+
+<br/>
+<table style="width:100%">
+  <tr>
+    <th>HomeActivity</th>
+  <th>Description</th>
+  </tr>
+  <tr>
+    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen3.png"></td>
+    <td>
+In this activity a driver can access to the application functionalities:
+
+<ul>
+  <li>By clicking on the <b>FIND A PARK</b> button the driver has access to the main function of the application, that is to find and book a parking space near the destination;</li>
+  <li>By clicking on the <b>DETAILS</b> button the user can view and modify his data, for example add his vehicles and payment methods;</li>
+<li>By clicking on the <b>PAYMENT</b> button the user can view and manage all pending or executed payments;</li>
+<li>By clicking on the <b>NOTICE</b> button the user can see if there are notices (for example problems with payments or notices of fine);</li>
+<li>By clicking on the <b>SETTINGS</b> button the user can manage preferences;</li>
+<li>
+by clicking the <b>LOG OUT</b> button the user can log out from the application and return to the MainActivity.</li>
+</ul>
+
+</td>
+  </tr>
+</table>
+
