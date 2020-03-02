@@ -28,7 +28,7 @@ The following schema shows the general architecture of the Android application.
   <th>Description</th>
   </tr>
   <tr>
-    <td><img maxHeight="400px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen9.png"></td>
+    <td><img height="500px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen9.png"></td>
     <td>This is the screen shown after installing the application on your device. At this point, the user can choose whether to: <br/>
 <ul>
   <li>Log in to the application clicking the button on the left;</li>
@@ -45,7 +45,7 @@ The following schema shows the general architecture of the Android application.
   <th>Description</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen9.png"></td>
+    <td><img height="500px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen0.png"></td>
     <td>In this activity a user can register as a driver:
 
 <ul>
