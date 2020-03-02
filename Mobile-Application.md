@@ -20,6 +20,7 @@ The following schema shows the general architecture of the Android application.
 <img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/architecture.png">
 
 ## Activities
+
 <br/>
 <table style="width:100%">
   <tr>
@@ -28,7 +29,7 @@ The following schema shows the general architecture of the Android application.
   </tr>
   <tr>
     <td><img maxHeight="400px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen9.png"></td>
-    <td>This is the screen shown after installing the application on your device. At this point, the user can choose whether to:
+    <td>This is the screen shown after installing the application on your device. At this point, the user can choose whether to: <br/>
 <ul>
   <li>Log in to the application clicking the button on the left;</li>
   <li>Register himself clicking in the “Sign In” button; </li>
@@ -37,4 +38,24 @@ The following schema shows the general architecture of the Android application.
   </tr>
 </table>
 
+<br/>
+<table style="width:100%">
+  <tr>
+    <th>RegistrationActivity</th>
+  <th>Description</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen9.png"></td>
+    <td>In this activity a user can register as a driver:
+
+<ul>
+  <li>"Name" and "Surname" fields cannot be empty;</li>
+  <li>"email" and "telephone number" fields cannot be empty and must be consistent (e.g. email@mail.com and 555 555)</li>
+  <li>“password” should be composed by  at least 8 character
+</li>
+</ul>
+By clicking the "sign in" button the data entered by the user is sent to the server in POST to be validated and subsequently added to the database, if there are no problems the user is redirected to homeActivity and the data is saved in the server.
+</td>
+  </tr>
+</table>
 
