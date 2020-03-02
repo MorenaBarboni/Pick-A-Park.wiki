@@ -181,6 +181,7 @@ PLEASE NOTE: the application is under development so the route is represented by
 </td>
   </tr>
 </table>
+<br/>
 
 ## Future Developments
 
@@ -231,6 +232,27 @@ Not implemented
   </tr>
 </table>
 
+<br/>
+<table style="width:100%">
+  <tr>
+    <th width = 30%>Details</th>
+  <th>Description</th>
+  </tr>
+  <tr >
+    <td width = 30%><img  src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/details.png"></td>
+    <td>
 
+<i>Current state</i>: 
+Not implemented
+
+<i>Future developments</i>: 
+<ul>
+  <li>In this part of the application the user can update / modify / add personal details and information;</li>
+  <li>In order to search for and reserve a parking space, the user must add one or more payment methods and one or more cars in this section.
+</li>
+</ul>
+</td>
+  </tr>
+</table>
 
 
