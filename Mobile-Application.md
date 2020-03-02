@@ -182,5 +182,55 @@ PLEASE NOTE: the application is under development so the route is represented by
   </tr>
 </table>
 
+## Future Developments
+
+<br/>
+<table style="width:100%">
+  <tr>
+    <th width = 30%>FindAPark</th>
+  <th>Description</th>
+  </tr>
+  <tr >
+    <td width = 30%><img  src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/iconset1.png"></td>
+    <td>
+
+<i>Current state</i>: 
+simulates driving a driver through an animation without actual localization
+
+<i>Future developments</i>: 
+<ul>
+  <li>The button will be disabled until the user has provided at least one car and a payment method.If the button is disabled the icon on the left will be replaced with the one on the right;</li>
+  <li>Apply a real location of the user with an actual tracking on a map</li>
+</li>
+</ul>
+</td>
+  </tr>
+</table>
+
+<br/>
+<table style="width:100%">
+  <tr>
+    <th width = 30%>Notice</th>
+  <th>Description</th>
+  </tr>
+  <tr >
+    <td width = 30%><img  src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/iconset2.png"></td>
+    <td>
+
+<i>Current state</i>: 
+Not implemented
+
+<i>Future developments</i>: 
+<ul>
+  <li>This part of the application is dedicated to notices. If the user has overdue payments, the parking company may want to warn the user before proceeding legally;</li>
+  <li>This activity will show a table with all the notices for the current user;</li>
+<li>When a user has at least one notification, the icon on the left will be replaced with the one on the right.
+</li>
+</ul>
+</td>
+  </tr>
+</table>
+
+
 
 
