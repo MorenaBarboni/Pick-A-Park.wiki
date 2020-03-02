@@ -255,4 +255,26 @@ Not implemented
   </tr>
 </table>
 
+<br/>
+<table style="width:100%">
+  <tr>
+    <th width = 30%>Payments</th>
+  <th>Description</th>
+  </tr>
+  <tr >
+    <td width = 30%><img  src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/payment.png"></td>
+    <td>
 
+<i>Current state</i>: 
+Not implemented
+
+<i>Future developments</i>: 
+This part should be divided into two subsections:
+<ul>
+  <li>A first section to access the history of payments;</li>
+  <li>Another section with the list of payments to be made. They user should also be able to select from the list the payments he wants to make.</li>
+<li>It might be a good idea to include an option for enabling automated payment (for example, every week all the user stops are automatically paid)</li>
+</ul>
+</td>
+  </tr>
+</table>
