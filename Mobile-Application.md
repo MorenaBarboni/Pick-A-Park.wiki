@@ -19,6 +19,8 @@ The following schema shows the general architecture of the Android application.
 
 <img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/architecture.png">
 
+## Activities
+<br/>
 <table style="width:100%">
   <tr>
     <th>MainActivity</th>
