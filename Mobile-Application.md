@@ -24,11 +24,11 @@ The following schema shows the general architecture of the Android application.
 <br/>
 <table style="width:100%">
   <tr>
-    <th width = 25%>MainActivity</th>
+    <th width = 35%>MainActivity</th>
   <th>Description</th>
   </tr>
   <tr>
-    <td width = 25%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-main.png"></td>
+    <td width = 35%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-main.png"></td>
     <td>This is the screen shown after installing the application on your device. At this point, the user can choose whether to: <br/> <br/>
 
 <ul>
@@ -42,11 +42,11 @@ The following schema shows the general architecture of the Android application.
 <br/>
 <table style="width:100%">
   <tr>
-    <th width = 25%>RegistrationActivity</th>
+    <th width = 35%>RegistrationActivity</th>
   <th>Description</th>
   </tr>
   <tr>
-    <td width = 25%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-registration.png"></td>
+    <td width = 35%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-registration.png"></td>
     <td>In this activity a user can register as a driver: <br/><br/>
 <ul>
   <li>"Name" and "Surname" fields cannot be empty;</li>
@@ -63,11 +63,11 @@ By clicking the "sign in" button the data entered by the user is sent to the ser
 <br/>
 <table style="width:100%">
   <tr>
-    <th width = 25%>LogInActivity</th>
+    <th width = 35%>LogInActivity</th>
   <th>Description</th>
   </tr>
   <tr>
-    <td width = 25%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-login.png"></td>
+    <td width = 35%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-login.png"></td>
     <td>
 In this activity a user can log in as a driver with:  <br/><br/>
 <ul>
@@ -83,11 +83,11 @@ By clicking the "log in" button the data entered by the user is sent to the serv
 <br/>
 <table style="width:100%">
   <tr>
-    <th width = 25%>HomeActivity</th>
+    <th width = 35%>HomeActivity</th>
   <th>Description</th>
   </tr>
   <tr>
-    <td width = 25%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-home.png"></td>
+    <td width = 35%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-home.png"></td>
     <td>
 In this activity a driver can access to the application functionalities:  <br/><br/>
 <ul>
@@ -106,11 +106,11 @@ By clicking the <b>LOG OUT</b> button the user can log out from the application 
 <br/>
 <table style="width:100%">
   <tr>
-    <th width = 25%>StartAndDestinationActivity</th>
+    <th width = 35%>StartAndDestinationActivity</th>
   <th>Description</th>
   </tr>
   <tr>
-    <td width = 25%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-parkStartDestination.png"></td>
+    <td width = 35%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-parkStartDestination.png"></td>
     <td>
 By clicking on the “FIND A PARK” button the driver arrives to this activity. At this point the driver must insert two addresses:  <br/><br/>
 <ul>
@@ -129,11 +129,11 @@ The user is then redirected to the <i>FindAParkSelectionActivity</i> activity
 <br/>
 <table style="width:100%">
   <tr>
-    <th width = 25%>FindAParkSelectionActivity</th>
+    <th width = 35%>FindAParkSelectionActivity</th>
   <th>Description</th>
   </tr>
   <tr>
-    <td width = 25%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-parkDetails.png"></td>
+    <td width = 35%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-parkDetails.png"></td>
     <td>
 
 In this activity the user can choose which vehicle and payment method to use, and his preferences for the parking spot.
@@ -147,11 +147,11 @@ A GET request is sent to the server to obtain the parking closest to the previou
 <br/>
 <table style="width:100%">
   <tr>
-    <th width = 25%>BookingConfirmationActivity</th>
+    <th width = 35%>BookingConfirmationActivity</th>
   <th>Description</th>
   </tr>
   <tr>
-    <td width = 25%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-booking.png"></td>
+    <td width = 35%><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen-booking.png"></td>
     <td>
 In this activity the parking details are shown and the user can confirm the reservation and get the necessary information to reach the parking spot.
 If there were no problems with the booking, the user is redirected to <i>MapActivity</i>.
