@@ -28,11 +28,12 @@ The following schema shows the general architecture of the Android application.
   <th>Description</th>
   </tr>
   <tr>
-    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen9.png"></td>
-    <td>This is the screen shown after installing the application on your device. At this point, the user can choose whether to: <br/>
+    <td><img width="300px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen9.png"></td>
+    <td>This is the screen shown after installing the application on your device. At this point, the user can choose whether to: <br/> <br/>
+
 <ul>
-  <li>Log in to the application clicking the button on the left;</li>
-  <li>Register himself clicking in the “Sign In” button; </li>
+  <li><b>Log in</b> to the application clicking the button on the left;</li>
+  <li><b>Register</b> himself clicking in the “Sign In” button; </li>
 </ul>
 </td>
   </tr>
@@ -45,15 +46,15 @@ The following schema shows the general architecture of the Android application.
   <th>Description</th>
   </tr>
   <tr>
-    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen0.png"></td>
-    <td>In this activity a user can register as a driver:
+    <td><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen0.png"></td>
+    <td>In this activity a user can register as a driver: <br/><br/>
 <ul>
   <li>"Name" and "Surname" fields cannot be empty;</li>
   <li>"email" and "telephone number" fields cannot be empty and must be consistent (e.g. email@mail.com and 555 555)</li>
   <li>“password” should be composed by  at least 8 character
 </li>
 </ul>
-By clicking the "sign in" button the data entered by the user is sent to the server in POST to be validated and subsequently added to the database, if there are no problems the user is redirected to homeActivity and the data is saved in the server.
+By clicking the "sign in" button the data entered by the user is sent to the server in POST to be validated and subsequently added to the database, if there are no problems the user is redirected to <i>homeActivity</i> and the data is saved in the server.
 </td>
   </tr>
 </table>
@@ -66,9 +67,9 @@ By clicking the "sign in" button the data entered by the user is sent to the ser
   <th>Description</th>
   </tr>
   <tr>
-    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen1.png"></td>
+    <td><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen1.png"></td>
     <td>
-In this activity a user can log in as a driver with:
+In this activity a user can log in as a driver with:  <br/><br/>
 <ul>
   <li>His phone number;</li>
   <li>His password</li>
@@ -86,9 +87,9 @@ By clicking the "log in" button the data entered by the user is sent to the serv
   <th>Description</th>
   </tr>
   <tr>
-    <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen3.png"></td>
+    <td><img src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen3.png"></td>
     <td>
-In this activity a driver can access to the application functionalities: <br/>
+In this activity a driver can access to the application functionalities:  <br/><br/>
 <ul>
   <li>By clicking on the <b>FIND A PARK</b> button the driver has access to the main function of the application, that is to find and book a parking space near the destination;</li>
   <li>By clicking on the <b>DETAILS</b> button the user can view and modify his data, for example add his vehicles and payment methods;</li>
@@ -96,9 +97,8 @@ In this activity a driver can access to the application functionalities: <br/>
 <li>By clicking on the <b>NOTICE</b> button the user can see if there are notices (for example problems with payments or notices of fine);</li>
 <li>By clicking on the <b>SETTINGS</b> button the user can manage preferences;</li>
 <li>
-by clicking the <b>LOG OUT</b> button the user can log out from the application and return to the MainActivity.</li>
+By clicking the <b>LOG OUT</b> button the user can log out from the application and return to the MainActivity.</li>
 </ul>
-
 </td>
   </tr>
 </table>
@@ -112,7 +112,7 @@ by clicking the <b>LOG OUT</b> button the user can log out from the application 
   <tr>
     <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen4.png"></td>
     <td>
-By clicking on the “FIND A PARK” button the driver arrives to this activity. At this point the driver must insert two addresses:
+By clicking on the “FIND A PARK” button the driver arrives to this activity. At this point the driver must insert two addresses:  <br/><br/>
 <ul>
   <li>The start address;</li>
   <li>The address of the destination</li>
@@ -120,7 +120,8 @@ By clicking on the “FIND A PARK” button the driver arrives to this activity.
 </ul>
 
 Once the user clicks on the confirm button, the Geocoding API are called: those API allows to convert the address input by the user into geographic coordinates ( latitude and longitude).
-Geographic coordinates will be then used to retrieve the directions. The user is then redirected to the FindAParkSelectionActivity activity 
+Geographic coordinates will be then used to retrieve the directions. <br/>
+The user is then redirected to the <i>FindAParkSelectionActivity</i> activity 
 </td>
   </tr>
 </table>
@@ -137,7 +138,8 @@ Geographic coordinates will be then used to retrieve the directions. The user is
 
 In this activity the user can choose which vehicle and payment method to use, and his preferences for the parking spot.
 
-Once it is done, the user can click on “Find your park”. A GET request is sent to the server to obtain the parking closest to the previously specified user destination. If a parking is available, the user is redirected to the BookingConfirmationActivity activity.
+Once it is done, the user can click on “Find your park”. <br/>
+A GET request is sent to the server to obtain the parking closest to the previously specified user destination. If a parking is available, the user is redirected to the <i>BookingConfirmationActivity</i>.
 </td>
   </tr>
 </table>
@@ -151,8 +153,8 @@ Once it is done, the user can click on “Find your park”. A GET request is se
   <tr>
     <td><img min-height="500px" max-height="450px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen6.png"></td>
     <td>
-In this activity the parking details are shown and the user can confirm the reservation and have the necessary information to get to the parking.
-If there were no problems with the booking, the user is redirected to the activity MapActivity.
+In this activity the parking details are shown and the user can confirm the reservation and get the necessary information to reach the parking spot.
+If there were no problems with the booking, the user is redirected to <i>MapActivity</i>.
 </td>
   </tr>
 </table>
@@ -171,7 +173,7 @@ If there were no problems with the booking, the user is redirected to the activi
 </td>
     <td>
 In this activity the user is guided to the parking spot reserved for him.
-Pressing the "Start" button starts the route to the parking space, and the "Start" button is replaced by a "Cancel" button that returns to HomeActivity. <br/><br/>
+Pressing the "Start" button starts the route to the parking space, and the "Start" button is replaced by a "Cancel" button that returns to <i>HomeActivity. <br/><br/>
 
 At the beginning the <i>CloserPark</i> button is disabled. Every 5 seconds the same GET request carried out in FindAParkSelectionActivity is sent to the server. If a parking space closer to the current destination is found, then the button is enabled and the user is able to press it. If the user presses the button he is redirected to the BookingConfirmationActivity where he can confirm the reservation for his new parking and obtain the necessary indications.
 <br/><br/>
