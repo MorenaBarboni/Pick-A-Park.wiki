@@ -156,3 +156,23 @@ If there were no problems with the booking, the user is redirected to the activi
 </td>
   </tr>
 </table>
+
+<br/>
+<table style="width:100%">
+  <tr>
+    <th>MapActivity</th>
+  <th>Description</th>
+  </tr>
+  <tr>
+    <td>
+<div class="row">
+<img width="800px" src="https://github.com/MorenaBarboni/Pick-A-Park/wiki/Images/screen10.png">
+</div>
+</td>
+    <td>
+In this activity the parking details are shown and the user can confirm the reservation and have the necessary information to get to the parking.
+If there were no problems with the booking, the user is redirected to the activity MapActivity.
+</td>
+  </tr>
+</table>
+
