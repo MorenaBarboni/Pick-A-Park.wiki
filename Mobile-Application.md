@@ -170,9 +170,15 @@ If there were no problems with the booking, the user is redirected to the activi
 </div>
 </td>
     <td>
-In this activity the parking details are shown and the user can confirm the reservation and have the necessary information to get to the parking.
-If there were no problems with the booking, the user is redirected to the activity MapActivity.
+In this activity the user is guided to the parking spot reserved for him.
+Pressing the "Start" button starts the route to the parking space, and the "Start" button is replaced by a "Cancel" button that returns to HomeActivity. <br/><br/>
+
+At the beginning the <i>CloserPark</i> button is disabled. Every 5 seconds the same GET request carried out in FindAParkSelectionActivity is sent to the server. If a parking space closer to the current destination is found, then the button is enabled and the user is able to press it. If the user presses the button he is redirected to the BookingConfirmationActivity where he can confirm the reservation for his new parking and obtain the necessary indications.
+<br/><br/>
+PLEASE NOTE: the application is under development so the route is represented by an animation.
 </td>
   </tr>
 </table>
+
+
 
