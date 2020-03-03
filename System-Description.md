@@ -21,11 +21,12 @@ Moreover, the system foresees the presence of an **IoT device** installed in cor
 ## Objectives
 
 The main goal of the project is to grant a useful service to the drivers who are looking for a parking space as near as possible to their final destination;
-* The Android application will let the user start a research for a parking space in a dynamic and continous way. In fact, the application will send requests to the server to check if a parking spot closer to the current one has become free.
-* A navigation activity will also be included in the application to inform the driver about his position and his distance from the selected parking spot.
-* In order to provide an accessible service, the booking activity will be designed to allow a research for parking spots with specific characteristics. These include the possibility of searching for an indoor, outdoor and accessible parking, and to choose the maximum distance between the parking spot and the driver's destination.
+* The Android application will provide a **dynamic and continuous parking spot research** function to the drivers. In fact, the application will send requests to the server to check if a parking spot closer to the current one has become free.
+   * In order to provide an accessible service, the research activity will be designed to find parking spots with specific characteristics. These include the possibility of searching for an indoor, outdoor and accessible parking, and to choose the maximum distance between the parking spot and the driver's destination.
+* The application will also include a **booking functionality**. If a vehicle parks on a parking spot without a reservation, the stop will be considered invalid. 
+* A **navigation** activity will also be included in the application to direct the user towards his destination, and to inform him about the current position and the distance from the parking spot.
 
-The main goal of the web application is to provide insights about the status of the parking spots managed by the system, however, different objectives have been defined according to the specific actor considered.
+The main goal of the web application is to provide management functionalities however, different objectives have been defined according to the specific actor considered.
 * A **municipality employee** will be able to approve the parking space requests sent by the parking companies.
  Moreover, he will also be able to check the current status of each parking space and, if needed, decide to deactivate a parking space. This can be useful in many situation, such as road work in the area.
 * Each **parking company employee** will have a private area from which it will be able to request new parking spaces to the municipality. The application will show the status of each parking spot in real-time, and will show useful insights about the usage of each parking spot. The companies will also be able to check problematic stops, such as the ones that have not been paid by the drivers, and invalid stops. These problems can be notified to the municipal police through a notification system.
