@@ -4,7 +4,7 @@ The Android application has been designed to have many functionalities, such as 
 </p>
 
 <p>
-The application interacts with the Pick-A-Park API services to perform user authentication, and to manage payments and bookings. However, <b>Google APIs</b> are also used to implement an efficient navigation functionality. These are:
+The application interacts with the <b>Pick-A-Park API</b> services to perform user authentication, and to manage payments and bookings. However, <b>Google APIs</b> are also used to implement an efficient navigation functionality. These are:
 <ul>
   <li> <b>Geocoding:</b> The Geocoding API service allows to convert the address input by the user into geographic coordinates (latitude and longitude). The data can then be sent to the central server to retrieve the closest parking with more precision. </li>
   <li><b>Directions:</b> The Google Directions API service allows to calculate directions between locations. It is possible to search for directions specifically for driving. Once specified the origin and the destination (in form of a string, or as coordinates), it is possible to obtain the most efficient routes between the two locations.  This allows the application to direct the driver towards the parking spot in the most efficient way, as the API takes into account travel time, distance and other factors to pick the best route. </li>
