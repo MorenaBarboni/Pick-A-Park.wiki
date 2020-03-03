@@ -22,7 +22,6 @@ Moreover, the system foresees the presence of an **IoT device** installed in cor
 
 The main goal of the project is to grant a useful service to the drivers who are looking for a parking space as near as possible to their final destination;
 * The Android application will provide a **dynamic and continuous parking spot research** function to the drivers. In fact, the application will send requests to the server to check if a parking spot closer to the current one has become free.
-   * In order to provide an accessible service, the research activity will be designed to find parking spots with specific characteristics. These include the possibility of searching for an indoor, outdoor and accessible parking, and to choose the maximum distance between the parking spot and the driver's destination.
 * The application will also include a **booking functionality**. If a vehicle parks on a parking spot without a reservation, the stop will be considered invalid. 
 * A **navigation** activity will also be included in the application to direct the user towards his destination, and to inform him about the current position and the distance from the parking spot.
 
